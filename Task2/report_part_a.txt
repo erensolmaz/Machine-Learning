@@ -1,0 +1,33 @@
+============================================================
+COMP4350 - Part A: CART Decision Tree Report
+============================================================
+
+Algorithm: CART (Gini Index)
+Training instances: 501
+Test instances: 126
+Number of features: 4
+Features: Neighborhood, Price (TRY), Age (Years), Net Square Meters (m2)
+Classes: high, low, medium, very high
+Tree depth: 10
+Total nodes: 163
+
+Train Results:
+  Accuracy: 1.0
+  TP Rate (Recall): 1.0
+  TN Rate: 1.0
+  Precision: 1.0
+  F-Score: 1.0
+  Total Number of TP: 501
+  Total Number of TN: 1503
+
+Test Results:
+  Accuracy: 0.706
+  TP Rate (Recall): 0.737
+  TN Rate: 0.895
+  Precision: 0.735
+  F-Score: 0.736
+  Total Number of TP: 89
+  Total Number of TN: 341
+
+Note: Metrics are macro-averaged across all classes (One-vs-Rest).
+Decision tree graph saved as: decision_tree.png

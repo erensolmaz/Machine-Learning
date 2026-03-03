@@ -22,7 +22,45 @@ python knn_model.py
 - Accuracy: 72%
 - Misclassified: 14/50 samples
 
-### Requirements
+---
+
+## Task 2: Decision Tree & Random Forest
+
+Multi-class classification on real estate data using CART Decision Tree and Random Forest (Random Subspace Method), implemented from scratch without any ML libraries.
+
+### Files
+- `Task2/decision_tree.py` - CART Decision Tree implementation (Part A)
+- `Task2/random_forest.py` - Random Forest implementation (Part B)
+- `Task2/report_part_a.txt` - Part A performance report (Train & Test)
+- `Task2/report_part_b.txt` - Part B performance report (Test only)
+- `Task2/decision_tree.png` - Decision tree visualization
+- `Task2/X_train.xlsx` - Training data (501 instances)
+- `Task2/X_test.xlsx` - Test data (126 instances)
+
+### Dataset
+- **Features (4):** Neighborhood (nominal), Price (TRY), Age (Years), Net Square Meters (m²)
+- **Classes (4):** low, medium, high, very high
+
+### How to Run
+```bash
+cd Task2
+python decision_tree.py    # Part A - CART Decision Tree
+python random_forest.py    # Part B - Random Forest
+```
+
+### Results
+
+| Metric | Decision Tree (Train) | Decision Tree (Test) | Random Forest (Test) |
+|---|---|---|---|
+| Accuracy | 1.000 | 0.706 | 0.738 |
+| TP Rate (Recall) | 1.000 | 0.737 | 0.737 |
+| TN Rate | 1.000 | 0.895 | 0.903 |
+| Precision | 1.000 | 0.735 | 0.763 |
+| F-Score | 1.000 | 0.736 | 0.749 |
+
+---
+
+## Requirements
 
 Install dependencies:
 ```bash
