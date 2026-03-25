@@ -60,6 +60,32 @@ python random_forest.py    # Part B - Random Forest
 
 ---
 
+## Midterm Project: MLP & K-Means
+
+Multi-Layer Perceptron (Back-Propagation and SGD) and K-Means Clustering algorithms implemented from scratch without ML libraries.
+
+### Files
+- `midterm/part_a_mlp.py` - MLP Regression implementation (Part A)
+- `midterm/part_b_kmeans.py` - K-Means Clustering implementation (Part B)
+- `midterm/report_part_a.txt` - Part A performance report (Train & Test)
+- `midterm/result.txt` - Part B clustering results and performance scores
+- `midterm/cluster_visualization_*.png` - Interactive cluster visualization examples
+- `midterm/midtermProject-part1-*.xlsx` - Part A datasets
+- `midterm/midtermProject-part2-data.xlsx` - Part B dataset
+
+### Details
+- **Part A:** 3 features and a price attribute. Predicts house prices using an MLP Neural Network.
+- **Part B:** 3 numeric features for clustering. Dynamically assigns `k` clusters based on user input.
+
+### How to Run
+```bash
+cd midterm
+python part_a_mlp.py       # Part A - MLP
+python part_b_kmeans.py    # Part B - K-Means
+```
+
+---
+
 ## Requirements
 
 Install dependencies:
