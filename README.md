@@ -75,7 +75,7 @@ Multi-Layer Perceptron (Back-Propagation and SGD) and K-Means Clustering algorit
 
 ### Details
 - **Part A:** 3 features and a price attribute. Predicts house prices using an MLP Neural Network.
-- **Part B:** 3 numeric features for clustering. Dynamically assigns `k` clusters based on user input.
+- **Part B:** 3 numeric features for clustering. Dynamically assigns `k` clusters based on user input. 
 
 ### How to Run
 ```bash
