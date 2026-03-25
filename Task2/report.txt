@@ -1,0 +1,62 @@
+============================================================
+COMP4350 - Assignment Report
+Eren Solmaz
+============================================================
+
+======================
+PART A: CART Decision Tree
+======================
+
+Algorithm: CART (Gini Index)
+Training instances: 501
+Test instances: 126
+Number of features: 4
+Features: Neighborhood, Price (TRY), Age (Years), Net Square Meters (m2)
+Classes: high, low, medium, very high
+Tree depth: 10
+Total nodes: 163
+
+Train Results:
+Accuracy: 1.0
+TP Rate (Recall): 1.0
+TN Rate: 1.0
+Precision: 1.0
+F-Score: 1.0
+Total Number of TP: 501
+Total Number of TN: 1503
+
+Test Results:
+Accuracy: 0.706
+TP Rate (Recall): 0.737
+TN Rate: 0.895
+Precision: 0.735
+F-Score: 0.736
+Total Number of TP: 89
+Total Number of TN: 341
+
+Decision Tree Graph: decision_tree.png (attached)
+
+Note: Metrics are macro-averaged across all classes (One-vs-Rest).
+
+======================
+PART B: Random Forest
+======================
+
+Algorithm: Random Forest with Random Subspace Method
+Base classifier: CART Decision Tree (Gini Index)
+Number of trees: 50
+Features per tree: 3 out of 4
+Training instances: 501
+Test instances: 126
+
+Test Results:
+Accuracy: 0.738
+TP Rate (Recall): 0.737
+TN Rate: 0.903
+Precision: 0.763
+F-Score: 0.749
+Total Number of TP: 93
+Total Number of TN: 345
+
+Note: Metrics are macro-averaged across all classes (One-vs-Rest).
+Final predictions are determined by majority voting across all trees.
